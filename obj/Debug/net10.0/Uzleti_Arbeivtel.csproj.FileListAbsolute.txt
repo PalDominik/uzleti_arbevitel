@@ -1,0 +1,14 @@
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/bin/Debug/net10.0/Uzleti_Arbeivtel
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/bin/Debug/net10.0/Uzleti_Arbeivtel.deps.json
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/bin/Debug/net10.0/Uzleti_Arbeivtel.runtimeconfig.json
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/bin/Debug/net10.0/Uzleti_Arbeivtel.dll
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/bin/Debug/net10.0/Uzleti_Arbeivtel.pdb
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.GeneratedMSBuildEditorConfig.editorconfig
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.AssemblyInfoInputs.cache
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.AssemblyInfo.cs
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.csproj.CoreCompileInputs.cache
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.dll
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/refint/Uzleti_Arbeivtel.dll
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.pdb
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/Uzleti_Arbeivtel.genruntimeconfig.cache
+/home/yuri/RiderProjects/Uzleti_Arbeivtel/obj/Debug/net10.0/ref/Uzleti_Arbeivtel.dll
